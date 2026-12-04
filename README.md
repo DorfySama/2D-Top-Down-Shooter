@@ -77,7 +77,7 @@ Explore a 2D world from a top-down view, battle **skeleton enemies** and destroy
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/Download-2D%20Top--Down%20Shooter%20for%20Windows-orange?style=for-the-badge)](https://github.com/Dorfy373/2D-Top-Down-Shooter/releases/latest)
+[![Download](https://img.shields.io/badge/Download-2D%20Top--Down%20Shooter%20for%20Windows-orange?style=for-the-badge)](https://github.com/DorfySama/2D-Top-Down-Shooter/releases/latest)
 
 </div>
 
@@ -143,9 +143,9 @@ Explore a 2D world from a top-down view, battle **skeleton enemies** and destroy
 
 ## 👤 Author
 
-**Dorfy373**
+**DorfySama**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Dorfy373-181717?style=for-the-badge&logo=github)](https://github.com/Dorfy373)
+[![GitHub](https://img.shields.io/badge/GitHub-DorfySama-181717?style=for-the-badge&logo=github)](https://github.com/DorfySama)
 
 ⭐ Thanks for checking out my project! If you like it, leave a star! 🐸
 
